@@ -15,3 +15,5 @@ V0.3 Alpha 1.1: development only. Adds browser-local session restoration and ref
 V0.3 Alpha 2.1: read-only cloud panel, first 100 records per owned workspace. No migration or cloud writes. Local demo data remains separate and shared between test logins; never use real data. Clear cloud results on account changes and session verification. Test with dummy records only.
 
 V0.3 Alpha 2.2: dummy cloud writes only. Create generates alpha22-test IDs; edit/delete only marked records with that prefix. Existing Alpha 2.1 fixtures remain read-only in UI. Writes require returned matching row; update/delete filter by revision. This is preliminary client-side conflict checking, not server-enforced revision protection. No real data, no migration. Test in one tab. On uncertain write outcome reload before retrying.
+
+Alpha 2.3: separate dummy cloud buyer panel; first 100 profiles; only marked alpha23-test rows editable/deletable. Copy uses saved selected profile and existing phone formatting. No migration, no real customer data. Single tab only. Live testing pending.
