@@ -6,14 +6,3 @@ V0.2.2: Edit purchases from expanded details; replace photos; delete unsold purc
 V0.2.5: Vault displays unsold scarves only; photos retained and prices shown only in Details. Sales > Details > Edit sale or Cancel sale. Consolidated edits apply shared fields to the entire order and allocate totals equally to the cent. Cancelling one scarf retains and redistributes shared charges among remaining items; edit totals if needed. Cancellation does not refund money. Older sales lack original pre-sale status; cancellation returns these to For sale and reopens Purchased/Closed queue entries. New sales retain original status and queue. Back up before updating; no cloud sync or app authentication.
 
 V0.2.5: Item profit, item margin, postage balance and net margin in reporting and sale previews. Margins use aggregate revenue, not averages. Zero revenue displays N/A. Existing storage keys and net profit formula unchanged.
-
-V0.3 Alpha 1 — DEVELOPMENT ONLY
-Authentication and read-only workspace verification. No cloud business record or photo sync. Local demo storage uses separate keys, shared across test logins on the same browser; never enter real business data. Tokens are memory-only; reload or expiry requires login again. No secret keys. Use a separate local HTTP origin or development hosting, never overwrite the live repository. For a local test on Windows with Python installed: extract, open terminal in folder, run python -m http.server 8765, open http://localhost:8765. Stop server with Ctrl+C. No npm required.
-
-V0.3 Alpha 1.1: development only. Adds browser-local session restoration and refresh. Test in one tab only; concurrent refresh coordination and production security are not validated. Use dummy accounts; do not import business data. Test on HTTPS or localhost before release.
-
-V0.3 Alpha 2.1: read-only cloud panel, first 100 records per owned workspace. No migration or cloud writes. Local demo data remains separate and shared between test logins; never use real data. Clear cloud results on account changes and session verification. Test with dummy records only.
-
-V0.3 Alpha 2.2: dummy cloud writes only. Create generates alpha22-test IDs; edit/delete only marked records with that prefix. Existing Alpha 2.1 fixtures remain read-only in UI. Writes require returned matching row; update/delete filter by revision. This is preliminary client-side conflict checking, not server-enforced revision protection. No real data, no migration. Test in one tab. On uncertain write outcome reload before retrying.
-
-Alpha 2.3: separate dummy cloud buyer panel; first 100 profiles; only marked alpha23-test rows editable/deletable. Copy uses saved selected profile and existing phone formatting. No migration, no real customer data. Single tab only. Live testing pending.
